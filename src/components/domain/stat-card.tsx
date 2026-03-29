@@ -65,13 +65,13 @@ export function StatCard({
         </div>
 
         {/* Value */}
-        <div className="text-2xl font-bold tabular-nums text-foreground">
+        <div className="text-xl sm:text-2xl font-bold tabular-nums text-foreground">
           {value}
         </div>
 
         {/* Label + trend label */}
         <div className="flex flex-col gap-0.5">
-          <span className="text-sm text-muted-foreground">{label}</span>
+          <span className="text-xs sm:text-sm text-muted-foreground">{label}</span>
           {trend && (
             <span className="text-[10px] text-muted-foreground">{trend.label}</span>
           )}

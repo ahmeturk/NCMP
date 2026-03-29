@@ -78,7 +78,7 @@ export default function GovernmentDashboard() {
         }
       />
 
-      <div className="space-y-6 p-6">
+      <div className="space-y-4 p-4 sm:space-y-6 sm:p-6">
         {/* National KPIs */}
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           <StatCard
@@ -138,21 +138,21 @@ export default function GovernmentDashboard() {
               markers={mapMarkers}
               center={[34.8, 38.9]}
               zoom={6}
-              height="420px"
+              height="clamp(260px, 45vw, 420px)"
             />
           </CardContent>
         </Card>
 
         {/* Charts row */}
-        <div className="grid gap-6 lg:grid-cols-2">
+        <div className="grid gap-4 sm:gap-6 lg:grid-cols-2">
           <Card>
             <CardHeader>
               <CardTitle className="text-sm font-semibold">
                 {locale === "ar" ? "توزيع حالات الشحنات" : "Shipment Status Distribution"}
               </CardTitle>
             </CardHeader>
-            <CardContent>
-              <ResponsiveContainer width="100%" height={240}>
+            <CardContent className="px-2 sm:px-6">
+              <ResponsiveContainer width="100%" height={220}>
                 <PieChart>
                   <Pie
                     data={statusData}
@@ -160,8 +160,9 @@ export default function GovernmentDashboard() {
                     nameKey="name"
                     cx="50%"
                     cy="50%"
-                    outerRadius={80}
+                    outerRadius={75}
                     label={({ name, value }) => `${name}: ${value}`}
+                    labelLine={false}
                   >
                     {statusData.map((entry, index) => (
                       <Cell key={index} fill={entry.fill} />
@@ -179,15 +180,15 @@ export default function GovernmentDashboard() {
                 {locale === "ar" ? "الشحنات حسب المحافظة" : "Shipments by Governorate"}
               </CardTitle>
             </CardHeader>
-            <CardContent>
-              <ResponsiveContainer width="100%" height={240}>
-                <BarChart data={regionalData} layout="vertical">
-                  <XAxis type="number" tick={{ fontSize: 11 }} />
+            <CardContent className="px-2 sm:px-6">
+              <ResponsiveContainer width="100%" height={220}>
+                <BarChart data={regionalData} layout="vertical" margin={{ left: 0, right: 8 }}>
+                  <XAxis type="number" tick={{ fontSize: 10 }} />
                   <YAxis
                     type="category"
                     dataKey="name"
-                    width={locale === "ar" ? 80 : 90}
-                    tick={{ fontSize: 11 }}
+                    width={locale === "ar" ? 70 : 78}
+                    tick={{ fontSize: 10 }}
                   />
                   <Tooltip />
                   <Bar dataKey="shipments" fill="#0d9488" radius={[0, 4, 4, 0]} />

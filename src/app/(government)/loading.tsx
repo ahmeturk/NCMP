@@ -4,7 +4,7 @@ import { Card, CardContent, CardHeader } from "@/components/ui/card"
 
 export default function GovernmentLoading() {
   return (
-    <div className="space-y-6 p-6">
+    <div className="space-y-4 p-4 sm:space-y-6 sm:p-6">
       <div className="flex items-center justify-between border-b pb-4">
         <div className="space-y-2">
           <Skeleton className="h-6 w-64" />

@@ -86,7 +86,7 @@ export default function CarrierShipmentDetailPage() {
 
   if (!shipment) {
     return (
-      <div className="p-6">
+      <div className="p-4 sm:p-6">
         <EmptyState
           icon={Truck}
           title={isAr ? "الشحنة غير موجودة" : "Shipment not found"}

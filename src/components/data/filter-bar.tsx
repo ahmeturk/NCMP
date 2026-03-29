@@ -49,7 +49,7 @@ export function FilterBar({
   return (
     <div className="flex flex-wrap items-center gap-2">
       {/* Search input */}
-      <div className="relative flex-1 min-w-48">
+      <div className="relative flex-1 min-w-[180px] sm:min-w-48">
         <Search className="absolute start-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground pointer-events-none" />
         <Input
           value={searchValue}
@@ -66,7 +66,7 @@ export function FilterBar({
           value={filter.value || "__all__"}
           onValueChange={(v) => filter.onChange(v === "__all__" ? "" : v)}
         >
-          <SelectTrigger className="w-44">
+          <SelectTrigger className="w-36 sm:w-44">
             <SelectValue placeholder={filter.placeholder} />
           </SelectTrigger>
           <SelectContent>

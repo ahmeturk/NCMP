@@ -67,8 +67,8 @@ export function DataTable<T extends { id: string }>({
   })()
 
   return (
-    <div className="rounded-md border overflow-hidden">
-      <Table>
+    <div className="rounded-md border overflow-hidden overflow-x-auto">
+      <Table className="min-w-[600px]">
         <TableHeader>
           <TableRow>
             {columns.map((col) => (

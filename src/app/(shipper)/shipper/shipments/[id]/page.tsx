@@ -52,7 +52,7 @@ export default function ShipmentDetailPage() {
             </Button>
           }
         />
-        <div className="p-6">
+        <div className="p-4 sm:p-6">
           <EmptyState
             title={isAr ? "الشحنة غير موجودة" : "Shipment not found"}
             description={isAr ? "لم يتم العثور على هذه الشحنة" : "This shipment does not exist or was removed"}

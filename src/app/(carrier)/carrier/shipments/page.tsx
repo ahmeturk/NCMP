@@ -201,7 +201,7 @@ export default function CarrierShipmentsPage() {
         description={isAr ? "إدارة ومتابعة شحناتك" : "Manage and track your shipments"}
       />
 
-      <div className="p-6">
+      <div className="p-4 sm:p-6">
         <Tabs defaultValue="active">
           <TabsList className="mb-6">
             <TabsTrigger value="active" className="gap-1.5">
