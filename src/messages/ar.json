@@ -1,0 +1,158 @@
+{
+  "app": {
+    "name": "المنصة الوطنية لإدارة الشحن",
+    "shortName": "NCMP",
+    "tagline": "منصة رقمية وطنية لإدارة حركة الشحن والنقل"
+  },
+  "nav": {
+    "dashboard": "لوحة التحكم",
+    "shipments": "الشحنات",
+    "createShipment": "إنشاء شحنة",
+    "carriers": "الناقلون",
+    "availableLoads": "الأحمال المتاحة",
+    "fleet": "الأسطول",
+    "drivers": "السائقون",
+    "operations": "العمليات",
+    "exceptions": "الاستثناءات",
+    "reports": "التقارير",
+    "settings": "الإعدادات",
+    "notifications": "الإشعارات",
+    "profile": "الملف الشخصي",
+    "logout": "تسجيل الخروج",
+    "nationalDashboard": "لوحة المراقبة الوطنية",
+    "regionalActivity": "النشاط الإقليمي",
+    "shipmentOversight": "مراقبة الشحنات"
+  },
+  "auth": {
+    "login": "تسجيل الدخول",
+    "username": "اسم المستخدم",
+    "password": "كلمة المرور",
+    "role": "الدور",
+    "forgotPassword": "نسيت كلمة المرور؟",
+    "signIn": "دخول",
+    "contactSupport": "تواصل مع الدعم",
+    "welcome": "مرحباً بك في المنصة الوطنية لإدارة الشحن",
+    "logout": "تسجيل الخروج",
+    "logoutConfirm": "هل أنت متأكد من تسجيل الخروج؟"
+  },
+  "common": {
+    "search": "بحث",
+    "filter": "تصفية",
+    "export": "تصدير",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "confirm": "تأكيد",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "view": "عرض",
+    "back": "رجوع",
+    "next": "التالي",
+    "previous": "السابق",
+    "loading": "جارٍ التحميل...",
+    "noData": "لا توجد بيانات",
+    "error": "حدث خطأ",
+    "success": "تم بنجاح",
+    "all": "الكل",
+    "status": "الحالة",
+    "date": "التاريخ",
+    "actions": "الإجراءات",
+    "viewAll": "عرض الكل",
+    "reset": "إعادة تعيين",
+    "close": "إغلاق",
+    "submit": "إرسال",
+    "assign": "تعيين",
+    "accept": "قبول",
+    "resolve": "حل",
+    "contactCarrier": "تواصل مع الناقل",
+    "demoMode": "وضع العرض التجريبي",
+    "readOnly": "عرض فقط",
+    "results": "نتيجة",
+    "of": "من",
+    "noResults": "لا توجد نتائج"
+  },
+  "shipment": {
+    "status": {
+      "pending": "في الانتظار",
+      "assigned": "مُعيَّن",
+      "picked_up": "تم الاستلام",
+      "in_transit": "في الطريق",
+      "at_checkpoint": "عند نقطة التفتيش",
+      "delivered": "تم التسليم",
+      "cancelled": "ملغى",
+      "exception": "استثناء"
+    },
+    "cargoType": {
+      "general": "عام",
+      "fragile": "هش",
+      "refrigerated": "مبرد",
+      "hazardous": "خطر",
+      "documents": "وثائق",
+      "electronics": "إلكترونيات"
+    },
+    "fields": {
+      "trackingNumber": "رقم التتبع",
+      "origin": "المصدر",
+      "destination": "الوجهة",
+      "shipper": "الشاحن",
+      "carrier": "الناقل",
+      "driver": "السائق",
+      "cargo": "البضاعة",
+      "weight": "الوزن",
+      "volume": "الحجم",
+      "value": "القيمة",
+      "estimatedDelivery": "التسليم المتوقع",
+      "actualDelivery": "تاريخ التسليم الفعلي",
+      "createdAt": "تاريخ الإنشاء",
+      "unassigned": "غير مُعيَّن"
+    },
+    "actions": {
+      "create": "إنشاء شحنة",
+      "track": "تتبع",
+      "cancel": "إلغاء الشحنة",
+      "confirmDelivery": "تأكيد التسليم"
+    }
+  },
+  "carrier": {
+    "fields": {
+      "name": "اسم الشركة",
+      "license": "رقم الترخيص",
+      "region": "المنطقة",
+      "rating": "التقييم",
+      "fleet": "الأسطول",
+      "trucks": "شاحنات",
+      "vans": "سيارات",
+      "activeShipments": "شحنات نشطة",
+      "totalShipments": "إجمالي الشحنات"
+    },
+    "status": {
+      "active": "نشط",
+      "suspended": "موقوف"
+    }
+  },
+  "driver": {
+    "fields": {
+      "name": "اسم السائق",
+      "phone": "رقم الهاتف",
+      "license": "رقم الرخصة",
+      "trips": "الرحلات"
+    },
+    "status": {
+      "available": "متاح",
+      "on_trip": "في رحلة",
+      "offline": "غير متصل"
+    }
+  },
+  "roles": {
+    "shipper": "الشاحن",
+    "carrier": "الناقل",
+    "operator": "مشغل المنصة",
+    "government": "المراقب الحكومي"
+  },
+  "demo": {
+    "badge": "نسخة تجريبية",
+    "disclaimer": "هذه نسخة تجريبية للعرض فقط. جميع البيانات والمستخدمون وهميون.",
+    "enterAs": "الدخول كـ",
+    "chooseRole": "اختر دورك للدخول إلى المنصة",
+    "entering": "جارٍ الدخول..."
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "app": {
+    "name": "National Cargo Management Platform",
+    "shortName": "NCMP",
+    "tagline": "A national digital platform for cargo and transport management"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "shipments": "Shipments",
+    "createShipment": "Create Shipment",
+    "carriers": "Carriers",
+    "availableLoads": "Available Loads",
+    "fleet": "Fleet",
+    "drivers": "Drivers",
+    "operations": "Operations",
+    "exceptions": "Exceptions",
+    "reports": "Reports",
+    "settings": "Settings",
+    "notifications": "Notifications",
+    "profile": "Profile",
+    "logout": "Logout",
+    "nationalDashboard": "National Dashboard",
+    "regionalActivity": "Regional Activity",
+    "shipmentOversight": "Shipment Oversight"
+  },
+  "auth": {
+    "login": "Sign In",
+    "username": "Username",
+    "password": "Password",
+    "role": "Role",
+    "forgotPassword": "Forgot password?",
+    "signIn": "Sign In",
+    "contactSupport": "Contact Support",
+    "welcome": "Welcome to the National Cargo Management Platform",
+    "logout": "Logout",
+    "logoutConfirm": "Are you sure you want to sign out?"
+  },
+  "common": {
+    "search": "Search",
+    "filter": "Filter",
+    "export": "Export",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "loading": "Loading...",
+    "noData": "No data",
+    "error": "An error occurred",
+    "success": "Success",
+    "all": "All",
+    "status": "Status",
+    "date": "Date",
+    "actions": "Actions",
+    "viewAll": "View all",
+    "reset": "Reset",
+    "close": "Close",
+    "submit": "Submit",
+    "assign": "Assign",
+    "accept": "Accept",
+    "resolve": "Resolve",
+    "contactCarrier": "Contact Carrier",
+    "demoMode": "Demo Mode",
+    "readOnly": "Read-only",
+    "results": "results",
+    "of": "of",
+    "noResults": "No results"
+  },
+  "shipment": {
+    "status": {
+      "pending": "Pending",
+      "assigned": "Assigned",
+      "picked_up": "Picked Up",
+      "in_transit": "In Transit",
+      "at_checkpoint": "At Checkpoint",
+      "delivered": "Delivered",
+      "cancelled": "Cancelled",
+      "exception": "Exception"
+    },
+    "cargoType": {
+      "general": "General",
+      "fragile": "Fragile",
+      "refrigerated": "Refrigerated",
+      "hazardous": "Hazardous",
+      "documents": "Documents",
+      "electronics": "Electronics"
+    },
+    "fields": {
+      "trackingNumber": "Tracking Number",
+      "origin": "Origin",
+      "destination": "Destination",
+      "shipper": "Shipper",
+      "carrier": "Carrier",
+      "driver": "Driver",
+      "cargo": "Cargo",
+      "weight": "Weight",
+      "volume": "Volume",
+      "value": "Value",
+      "estimatedDelivery": "Est. Delivery",
+      "actualDelivery": "Actual Delivery",
+      "createdAt": "Created",
+      "unassigned": "Unassigned"
+    },
+    "actions": {
+      "create": "Create Shipment",
+      "track": "Track",
+      "cancel": "Cancel Shipment",
+      "confirmDelivery": "Confirm Delivery"
+    }
+  },
+  "carrier": {
+    "fields": {
+      "name": "Company Name",
+      "license": "License Number",
+      "region": "Region",
+      "rating": "Rating",
+      "fleet": "Fleet",
+      "trucks": "Trucks",
+      "vans": "Vans",
+      "activeShipments": "Active Shipments",
+      "totalShipments": "Total Shipments"
+    },
+    "status": {
+      "active": "Active",
+      "suspended": "Suspended"
+    }
+  },
+  "driver": {
+    "fields": {
+      "name": "Driver Name",
+      "phone": "Phone",
+      "license": "License Number",
+      "trips": "Trips"
+    },
+    "status": {
+      "available": "Available",
+      "on_trip": "On Trip",
+      "offline": "Offline"
+    }
+  },
+  "roles": {
+    "shipper": "Shipper",
+    "carrier": "Carrier",
+    "operator": "Platform Operator",
+    "government": "Government Monitor"
+  },
+  "demo": {
+    "badge": "Demo Version",
+    "disclaimer": "This is a demo version for presentation purposes only. All data and users are fictitious.",
+    "enterAs": "Enter as",
+    "chooseRole": "Choose your role to enter the platform",
+    "entering": "Entering..."
+  }
+}
